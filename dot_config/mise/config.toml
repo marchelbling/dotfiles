@@ -21,12 +21,12 @@ gcloud = "latest"
 gh = "latest"
 git-lfs = "latest"
 helm = "latest"
-java = "21"          # runtime for the jdtls language server (needs >=21); projects pin their own java in .mise.toml
+java = "25"          # runtime for the jdtls language server (jdtls 1.63+ needs >=25); projects pin their own java in .mise.toml
 jq = "latest"
 k9s = "latest"
 kubectl = "latest"
 kubectx = "latest"
-lightpanda = "0.3.6"
+lightpanda = "latest"
 neovim = "latest"
 obscura = "0.1.10"
 opencode = "latest"
@@ -50,7 +50,7 @@ vtsls = "latest"
 
 ### Python
 pyright = "latest"
-python = "3.11"
+python = "3.12.15"
 uv = "latest"
 
 ### Rust
@@ -58,3 +58,4 @@ uv = "latest"
 # rust-src is required for rust-analyzer to resolve/navigate std.
 rust = { version = "1.98", components = ["rust-src", "clippy", "rustfmt"] }
 rust-analyzer = "latest"  # standalone binary: mise does not shim the rustup component
+hunk = "latest"
