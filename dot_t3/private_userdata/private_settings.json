@@ -1,0 +1,134 @@
+{
+  "providerModelPreferences": {
+    "claudeAgent": {
+      "hiddenModels": [
+        "claude-opus-4-5",
+        "claude-opus-4-6",
+        "claude-opus-4-7",
+        "claude-opus-4-8",
+        "claude-sonnet-4-6",
+        "claude-haiku-4-5"
+      ],
+      "modelOrder": []
+    },
+    "opencode": {
+      "hiddenModels": [
+        "opencode-go/qwen3.7-plus",
+        "opencode/iceman-free",
+        "opencode-go/grok-4.7"
+      ],
+      "modelOrder": []
+    }
+  },
+  "storageCleanup": {
+    "worktreeOnMerge": true,
+    "worktreeUnchanged": true
+  },
+  "defaultAutoPull": true,
+  "defaultRuntimeMode": "auto",
+  "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "githubStarPromptDismissed": true,
+  "idleCompaction": "onReturn",
+  "threadGroupsEnabled": true,
+  "promptSuggestionsEnabled": false,
+  "mcpGatewayEnabled": true,
+  "branchNamePrefix": "marc",
+  "removeAgentCreditsOnMerge": true,
+  "sourceControlWritingStyle": {
+    "mode": "custom",
+    "customInstructions": "Use the following structure:\n```\n{title}\n\n**Summary:**\n{summary}\n\n**Test Plan:**\n{test plan}\n```\n\nwhere\n* {title}: follow conventional commits and add in parathensis which project is impacted\n* {summary}: this should link to previous PR or open issue when it exists. It should explain the previous state and shortcomings before explaining what we are changing. It should be as short as possible but with enough context.\n* {test plan}: this should not go into too many specific details but say if we're using unit vs e2e tests. When no automated tests where possible, then this section should explain what commands have been executed to try and prove that the diff works as expected.\n\nOptionally, commit description should also include a **Rollout Plan** if deploying requires extra care or follow up actions."
+  },
+  "reviewGuidesEnabled": true,
+  "pullRequestMergeMethod": "squash",
+  "providerInstances": {
+    "opencode": {
+      "driver": "opencode",
+      "enabled": true,
+      "usageAccess": "allowed"
+    },
+    "codex": {
+      "driver": "codex",
+      "enabled": false,
+      "usageAccess": "allowed"
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "usageAccess": "allowed"
+    }
+  },
+  "mcpServers": {
+    "datadog": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "https://mcp.datadoghq.eu/v1/mcp",
+        "headers": []
+      }
+    },
+    "grafana-corsair": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-grafana"
+        ],
+        "env": [
+          {
+            "name": "GRAFANA_URL",
+            "value": "",
+            "sensitive": true,
+            "valueRedacted": true
+          },
+          {
+            "name": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+            "value": "",
+            "sensitive": true,
+            "valueRedacted": true
+          }
+        ]
+      }
+    },
+    "grafana-mercator": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "uvx",
+        "args": [
+          "mcp-grafana"
+        ],
+        "env": [
+          {
+            "name": "GRAFANA_URL",
+            "value": "",
+            "sensitive": true,
+            "valueRedacted": true
+          },
+          {
+            "name": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+            "value": "",
+            "sensitive": true,
+            "valueRedacted": true
+          }
+        ]
+      }
+    },
+    "linear": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "https://mcp.linear.app/mcp",
+        "headers": []
+      }
+    },
+    "notion": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "https://mcp.notion.com/mcp",
+        "headers": []
+      }
+    }
+  }
+}

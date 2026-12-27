@@ -7,9 +7,11 @@ cask "font-anonymice-nerd-font", args: { appdir: "/Applications" }
 cask "basictex", args: { appdir: "/Applications" }
 cask "numi", args: { appdir: "/Applications" }
 cask "rectangle", args: { appdir: "/Applications" }
-cask "docker", args: { appdir: "/Applications" }
+cask "docker-desktop", args: { appdir: "/Applications" }
 cask "whatsapp", args: { appdir: "/Applications" }
 cask "wezterm"
+cask "claude"
+cask "t3-code"
 
 mas "Bear", id: 1091189122
 mas "Dato", id: 1470584107

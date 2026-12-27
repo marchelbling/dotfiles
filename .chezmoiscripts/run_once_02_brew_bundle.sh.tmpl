@@ -1,5 +1,6 @@
 {{ if eq .chezmoi.os "darwin" -}}
 #!/bin/bash
+# Brewfile hash, so that editing it runs this again: {{ include "Brewfile" | sha256sum }}
 
 set -eo pipefail
 
