@@ -55,6 +55,11 @@
     "claudeAgent": {
       "driver": "claudeAgent",
       "usageAccess": "allowed"
+    },
+    "cursor": {
+      "driver": "cursor",
+      "displayName": "Grok Build",
+      "enabled": true
     }
   },
   "mcpServers": {

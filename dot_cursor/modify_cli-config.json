@@ -1,0 +1,11 @@
+#!/bin/sh
+# Only manages .attribution: the rest of the file is account info and cache
+# written by Cursor. Also read by T3 Code's Grok Build provider (Cursor SDK).
+
+# mise installs jq after files are applied: leave the file as is until then.
+command -v jq >/dev/null || exec cat
+
+exec jq -n 'first(inputs, {}) | .attribution = {
+  attributeCommitsToAgent: false,
+  attributePRsToAgent: false
+}'
