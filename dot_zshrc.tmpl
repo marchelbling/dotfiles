@@ -68,4 +68,4 @@ if which docker >/dev/null 2>&1; then
     compinit
 fi
 
-alias duckdb="duckdb -cmd \"SET allow_asterisks_in_http_paths=true;\""
+alias duckdb="duckdb -cmd '.output /dev/null' -cmd 'INSTALL gcs FROM community; SET allow_asterisks_in_http_paths=true; LOAD gcs; CREATE SECRET (TYPE gcp, PROVIDER credential_chain);' -cmd '.output'"
